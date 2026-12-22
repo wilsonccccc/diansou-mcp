@@ -35,7 +35,8 @@ It talks to the free, public, read-only JSON API of **[DianSou](https://diansou.
 ## Installation
 
 ```bash
-# Download or clone this repository from its GitHub page, then:
+# Clone this repository from GitHub (https://github.com/diansou-org/diansou-mcp), then:
+git clone https://github.com/diansou-org/diansou-mcp.git
 cd diansou-mcp
 python3 diansou_mcp.py   # runs the stdio server; normally your MCP client starts it
 ```
@@ -165,11 +166,11 @@ Authenticity scores are automated signals, not guarantees. Always use your own j
 
 **Other DianSou open-source projects**
 
-- `diansou-mcp` (this project) — zero-dependency MCP server: Telegram search + authenticity audit for Claude, Cursor and other AI agents
-- `diansou-browser-extension` — Chrome / Edge extension with `tg` address-bar search and an AI authenticity card on `t.me` pages
-- `awesome-telegram-channels-2026` — data-grounded guide to authentic public Telegram channels
-- `telegram-channel-checker-cli` — zero-dependency CLI to batch-check channels for fake subscribers and scam risk
-- `telegram-osint-top-channels-2026` — open dataset of the top 200 public Telegram channels across 10 languages
+- [`diansou-mcp`](https://github.com/diansou-org/diansou-mcp) (this project) — zero-dependency MCP server: Telegram search + authenticity audit for Claude, Cursor and other AI agents
+- [`diansou-browser-extension`](https://github.com/diansou-org/diansou-browser-extension) — Chrome / Edge extension with `tg` address-bar search and an AI authenticity card on `t.me` pages
+- [`awesome-telegram-channels-2026`](https://github.com/diansou-org/awesome-telegram-channels-2026) — data-grounded guide to authentic public Telegram channels
+- [`telegram-channel-checker-cli`](https://github.com/diansou-org/telegram-channel-checker-cli) — zero-dependency CLI to batch-check channels for fake subscribers and scam risk
+- [`telegram-osint-top-channels-2026`](https://github.com/diansou-org/telegram-osint-top-channels-2026) — open dataset of the top 200 public Telegram channels across 10 languages
 
 
 **Articles**
@@ -201,7 +202,8 @@ Authenticity scores are automated signals, not guarantees. Always use your own j
 ### 快速开始
 
 ```bash
-# Download or clone this repository from its GitHub page, then:
+# Clone this repository from GitHub (https://github.com/diansou-org/diansou-mcp), then:
+git clone https://github.com/diansou-org/diansou-mcp.git
 cd diansou-mcp
 python3 diansou_mcp.py
 ```
@@ -249,7 +251,8 @@ python3 diansou_mcp.py
 ### Быстрый старт
 
 ```bash
-# Download or clone this repository from its GitHub page, then:
+# Clone this repository from GitHub (https://github.com/diansou-org/diansou-mcp), then:
+git clone https://github.com/diansou-org/diansou-mcp.git
 cd diansou-mcp
 python3 diansou_mcp.py
 ```
