@@ -181,6 +181,12 @@ Authenticity scores are automated signals, not guarantees. Always use your own j
 - Hashnode: [Verify Telegram channels in one click: the open-source DianSou browser extension](https://diansou.hashnode.dev/verify-telegram-channels-in-one-click-the-open-source-diansou-browser-extension-for-chrome-edge-firefox)
 - DianSou Engineering blog: https://diansou.hashnode.dev/
 
+## Listed on Glama
+
+[![diansou-mcp MCP server](https://glama.ai/mcp/servers/diansou-org/diansou-mcp/badges/score.svg)](https://glama.ai/mcp/servers/diansou-org/diansou-mcp)
+
+diansou-mcp is listed in the [Glama MCP server directory](https://glama.ai/mcp/servers/diansou-org/diansou-mcp). On the listing page you can browse the server's tools and check its quality score, and test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## License
 
 [MIT](LICENSE) © 2026 DianSou
