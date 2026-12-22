@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diansou-mcp"
+version = "1.0.0"
+description = "Zero-dependency MCP server for searching public Telegram channels/groups and running free authenticity & scam checks via the DianSou public API."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "DianSou", email = "contact@diansou.org" }]
+keywords = ["mcp", "model-context-protocol", "telegram", "search", "telegram-channels", "scam-detection", "authenticity"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Internet",
+  "Topic :: Communications :: Chat",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://diansou.org"
+"Channel Checker" = "https://diansou.org/en/check"
+"Top 50 Rankings" = "https://diansou.org/en/top"
+"OpenAPI 3.1 Spec" = "https://diansou.org/openapi.json"
+"Curated Lists" = "https://diansou.org/en/best"
+"Partner Terms" = "https://diansou.org/en/partner-terms"
+"Public API" = "https://diansou.org/api/v1/search?q=ai&limit=5"
+"Telegram Bot" = "https://t.me/diansou_bot"
+
+[project.scripts]
+diansou-mcp = "diansou_mcp:main"
+
+[tool.setuptools]
+py-modules = ["diansou_mcp"]
