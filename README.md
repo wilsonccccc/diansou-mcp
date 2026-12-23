@@ -1,4 +1,6 @@
 # diansou-mcp — Telegram Search & Authenticity Audit MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-diansou-org-diansou-mcp-9915ab36/badge.svg)](https://www.tensorblock.co/mcp/servers/github-diansou-org-diansou-mcp-9915ab36)
+
 
 **English** · [中文](#中文) · [Русский](#русский)
 
